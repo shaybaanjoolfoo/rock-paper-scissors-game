@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Rock Paper Scissors</h1>
+
+      <div class="moves">
+        <button class="move-button" onclick="playGame('Rock')">
+          <img src="rock.png" alt="Rock" class="move-icon" />
+        </button>
+
+        <button class="move-button" onclick="playGame('Paper')">
+          <img src="paper.png" alt="Paper" class="move-icon" />
+        </button>
+
+        <button class="move-button" onclick="playGame('Scissors')">
+          <img src="scissors.png" alt="Scissors" class="move-icon" />
+        </button>
+      </div>
+
+      <p class="result js-result">Choose a move to start the game.</p>
+
+      <p class="choices js-choices"></p>
+
+      <p class="score js-score"></p>
+
+      <div class="action-buttons">
+        <button class="action-button" onclick="resetScore()">
+          Reset Score
+        </button>
+        <button
+          class="action-button"
+          onclick="toggleAutoPlay()"
+          id="autoPlayButton"
+        >
+          Auto Play
+        </button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
